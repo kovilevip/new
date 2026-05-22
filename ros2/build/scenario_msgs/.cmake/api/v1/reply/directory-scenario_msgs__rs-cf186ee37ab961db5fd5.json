@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "scenario_msgs__rs",
+		"source" : "/home/kovilevip/fav/ros2/build/scenario_msgs/scenario_msgs__rs"
+	}
+}

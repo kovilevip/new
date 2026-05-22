@@ -1,0 +1,1 @@
+/home/kovilevip/fav/ros2/src/fav/fav/launch/simulation.launch.py

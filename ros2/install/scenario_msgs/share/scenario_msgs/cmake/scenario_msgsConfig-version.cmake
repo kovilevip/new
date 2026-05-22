@@ -1,0 +1,1 @@
+/home/kovilevip/fav/ros2/build/scenario_msgs/ament_cmake_core/scenario_msgsConfig-version.cmake

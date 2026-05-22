@@ -1,0 +1,1 @@
+/home/kovilevip/fav/ros2/build/fav/ament_cmake_environment_hooks/local_setup.sh

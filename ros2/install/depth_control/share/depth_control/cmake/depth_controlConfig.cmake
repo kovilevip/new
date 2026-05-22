@@ -1,0 +1,1 @@
+/home/kovilevip/fav/ros2/build/depth_control/ament_cmake_core/depth_controlConfig.cmake

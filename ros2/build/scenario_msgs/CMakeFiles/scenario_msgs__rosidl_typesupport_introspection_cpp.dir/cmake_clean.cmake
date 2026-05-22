@@ -1,0 +1,29 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/scenario_msgs/msg/detail/polygons_stamped__type_support.cpp.o"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/scenario_msgs/msg/detail/polygons_stamped__type_support.cpp.o.d"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/scenario_msgs/msg/detail/viewpoint__type_support.cpp.o"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/scenario_msgs/msg/detail/viewpoint__type_support.cpp.o.d"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/scenario_msgs/msg/detail/viewpoints__type_support.cpp.o"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/scenario_msgs/msg/detail/viewpoints__type_support.cpp.o.d"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/scenario_msgs/srv/detail/move_to_start__type_support.cpp.o"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/scenario_msgs/srv/detail/move_to_start__type_support.cpp.o.d"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/scenario_msgs/srv/detail/set_path__type_support.cpp.o"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/scenario_msgs/srv/detail/set_path__type_support.cpp.o.d"
+  "libscenario_msgs__rosidl_typesupport_introspection_cpp.pdb"
+  "libscenario_msgs__rosidl_typesupport_introspection_cpp.so"
+  "rosidl_typesupport_introspection_cpp/scenario_msgs/msg/detail/polygons_stamped__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/scenario_msgs/msg/detail/polygons_stamped__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/scenario_msgs/msg/detail/viewpoint__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/scenario_msgs/msg/detail/viewpoint__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/scenario_msgs/msg/detail/viewpoints__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/scenario_msgs/msg/detail/viewpoints__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/scenario_msgs/srv/detail/move_to_start__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/scenario_msgs/srv/detail/move_to_start__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/scenario_msgs/srv/detail/set_path__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/scenario_msgs/srv/detail/set_path__type_support.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

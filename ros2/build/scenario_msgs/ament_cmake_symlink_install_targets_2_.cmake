@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/kovilevip/fav/ros2/build/scenario_msgs/rosidl_generator_py/scenario_msgs/scenario_msgs_s__rosidl_typesupport_c.so" "TARGETS" "scenario_msgs_s__rosidl_typesupport_c" "DESTINATION" "lib/python3.12/site-packages/scenario_msgs")

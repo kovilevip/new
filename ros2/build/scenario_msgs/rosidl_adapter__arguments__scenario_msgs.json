@@ -1,0 +1,10 @@
+{
+  "package_name": "scenario_msgs",
+  "non_idl_tuples": [
+    "/home/kovilevip/fav/ros2/src/fav/scenario_msgs:msg/PolygonsStamped.msg",
+    "/home/kovilevip/fav/ros2/src/fav/scenario_msgs:msg/Viewpoint.msg",
+    "/home/kovilevip/fav/ros2/src/fav/scenario_msgs:msg/Viewpoints.msg",
+    "/home/kovilevip/fav/ros2/src/fav/scenario_msgs:srv/MoveToStart.srv",
+    "/home/kovilevip/fav/ros2/src/fav/scenario_msgs:srv/SetPath.srv"
+  ]
+}

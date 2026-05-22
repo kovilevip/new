@@ -1,0 +1,1 @@
+/home/kovilevip/fav/ros2/build/scenario_msgs/rosidl_generator_cpp/scenario_msgs/msg/detail/polygons_stamped__struct.hpp

@@ -1,0 +1,1 @@
+/home/kovilevip/fav/ros2/build/scenario_msgs/rosidl_typesupport_introspection_c/scenario_msgs/msg/detail/viewpoints__rosidl_typesupport_introspection_c.h

@@ -1,0 +1,16 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from scenario_msgs/srv/SetPath.srv
+// generated code does not contain a copyright notice
+
+#include "nav_msgs/msg/Path.idl"
+
+module scenario_msgs {
+  module srv {
+    struct SetPath_Request {
+      nav_msgs::msg::Path path;
+    };
+    struct SetPath_Response {
+      boolean success;
+    };
+  };
+};

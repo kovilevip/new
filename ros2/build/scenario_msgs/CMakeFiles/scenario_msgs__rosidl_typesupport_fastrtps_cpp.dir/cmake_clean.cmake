@@ -1,0 +1,29 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/scenario_msgs/msg/detail/dds_fastrtps/polygons_stamped__type_support.cpp.o"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/scenario_msgs/msg/detail/dds_fastrtps/polygons_stamped__type_support.cpp.o.d"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/scenario_msgs/msg/detail/dds_fastrtps/viewpoint__type_support.cpp.o"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/scenario_msgs/msg/detail/dds_fastrtps/viewpoint__type_support.cpp.o.d"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/scenario_msgs/msg/detail/dds_fastrtps/viewpoints__type_support.cpp.o"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/scenario_msgs/msg/detail/dds_fastrtps/viewpoints__type_support.cpp.o.d"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/scenario_msgs/srv/detail/dds_fastrtps/move_to_start__type_support.cpp.o"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/scenario_msgs/srv/detail/dds_fastrtps/move_to_start__type_support.cpp.o.d"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/scenario_msgs/srv/detail/dds_fastrtps/set_path__type_support.cpp.o"
+  "CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/scenario_msgs/srv/detail/dds_fastrtps/set_path__type_support.cpp.o.d"
+  "libscenario_msgs__rosidl_typesupport_fastrtps_cpp.pdb"
+  "libscenario_msgs__rosidl_typesupport_fastrtps_cpp.so"
+  "rosidl_typesupport_fastrtps_cpp/scenario_msgs/msg/detail/dds_fastrtps/polygons_stamped__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/scenario_msgs/msg/detail/dds_fastrtps/viewpoint__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/scenario_msgs/msg/detail/dds_fastrtps/viewpoints__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/scenario_msgs/msg/detail/polygons_stamped__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/scenario_msgs/msg/detail/viewpoint__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/scenario_msgs/msg/detail/viewpoints__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/scenario_msgs/srv/detail/dds_fastrtps/move_to_start__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/scenario_msgs/srv/detail/dds_fastrtps/set_path__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/scenario_msgs/srv/detail/move_to_start__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/scenario_msgs/srv/detail/set_path__rosidl_typesupport_fastrtps_cpp.hpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

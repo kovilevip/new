@@ -1,0 +1,267 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-c0d56c46aa3cd1368338.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "scenario_msgs__py",
+					"jsonFile" : "directory-scenario_msgs__py-4b0ce355bb9dc90e1da4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/kovilevip/fav/ros2/build/scenario_msgs/scenario_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "scenario_msgs__rs",
+					"jsonFile" : "directory-scenario_msgs__rs-cf186ee37ab961db5fd5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/kovilevip/fav/ros2/build/scenario_msgs/scenario_msgs__rs",
+					"targetIndexes" : 
+					[
+						14
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "scenario_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_scenario_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_scenario_msgs_egg-89d4459b300439550106.json",
+					"name" : "ament_cmake_python_build_scenario_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_scenario_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_scenario_msgs-576068b5372deba7c44a.json",
+					"name" : "ament_cmake_python_symlink_scenario_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scenario_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scenario_msgs-cf0ad7b16da8f2a20cb6.json",
+					"name" : "scenario_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scenario_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scenario_msgs__cpp-588916446be52d96d2d1.json",
+					"name" : "scenario_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "scenario_msgs__py::@d1e2d548da2977028d74",
+					"jsonFile" : "target-scenario_msgs__py-4af86865f0520e5c2ad1.json",
+					"name" : "scenario_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scenario_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scenario_msgs__rosidl_generator_c-cd2b4e0e8e0d25913529.json",
+					"name" : "scenario_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scenario_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scenario_msgs__rosidl_generator_py-ffcef4da163de9f1338e.json",
+					"name" : "scenario_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scenario_msgs__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scenario_msgs__rosidl_generator_type_description-062501b33bd058ee3f2d.json",
+					"name" : "scenario_msgs__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scenario_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scenario_msgs__rosidl_typesupport_c-ff0ab53dff63c7decc01.json",
+					"name" : "scenario_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scenario_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scenario_msgs__rosidl_typesupport_cpp-2553694db71038f3d83e.json",
+					"name" : "scenario_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scenario_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scenario_msgs__rosidl_typesupport_fastrtps_c-4bea85d9c0055c495d0c.json",
+					"name" : "scenario_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scenario_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scenario_msgs__rosidl_typesupport_fastrtps_cpp-30f480cde747f26fd2da.json",
+					"name" : "scenario_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scenario_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scenario_msgs__rosidl_typesupport_introspection_c-db2b352a8c2b27a8f266.json",
+					"name" : "scenario_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scenario_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scenario_msgs__rosidl_typesupport_introspection_cpp-c2ee4aee1d2b93820cbf.json",
+					"name" : "scenario_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "scenario_msgs__rs::@accfc42c8a6d57ac243b",
+					"jsonFile" : "target-scenario_msgs__rs-440ca322d75ecddc0405.json",
+					"name" : "scenario_msgs__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scenario_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scenario_msgs_s__rosidl_typesupport_c-ad1a4a0cfa47a861cf75.json",
+					"name" : "scenario_msgs_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scenario_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scenario_msgs_s__rosidl_typesupport_fastrtps_c-fc51c2272c0ee4efaac6.json",
+					"name" : "scenario_msgs_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scenario_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scenario_msgs_s__rosidl_typesupport_introspection_c-0f5cb7e2367fec774e58.json",
+					"name" : "scenario_msgs_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scenario_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scenario_msgs_uninstall-a0fe324c37c21f1e5286.json",
+					"name" : "scenario_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-dd1bfe3da0ef513d174e.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/kovilevip/fav/ros2/build/scenario_msgs",
+		"source" : "/home/kovilevip/fav/ros2/src/fav/scenario_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

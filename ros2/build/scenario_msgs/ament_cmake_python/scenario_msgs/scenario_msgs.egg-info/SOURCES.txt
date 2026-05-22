@@ -1,0 +1,13 @@
+setup.py
+scenario_msgs/__init__.py
+scenario_msgs.egg-info/PKG-INFO
+scenario_msgs.egg-info/SOURCES.txt
+scenario_msgs.egg-info/dependency_links.txt
+scenario_msgs.egg-info/top_level.txt
+scenario_msgs/msg/__init__.py
+scenario_msgs/msg/_polygons_stamped.py
+scenario_msgs/msg/_viewpoint.py
+scenario_msgs/msg/_viewpoints.py
+scenario_msgs/srv/__init__.py
+scenario_msgs/srv/_move_to_start.py
+scenario_msgs/srv/_set_path.py

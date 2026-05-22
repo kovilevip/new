@@ -1,0 +1,49 @@
+[0.013s] Invoking command in '/home/kovilevip/fav/ros2/build/keyboard_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /bin/cmake /home/kovilevip/fav/ros2/src/fav/keyboard_control --no-warn-unused-cli -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kovilevip/fav/ros2/install/keyboard_control
+[0.026s] Not searching for unused variables given on the command line.
+[0.176s] -- The C compiler identification is GNU 13.3.0
+[0.260s] -- The CXX compiler identification is GNU 13.3.0
+[0.282s] -- Detecting C compiler ABI info
+[0.422s] -- Detecting C compiler ABI info - done
+[0.436s] -- Check for working C compiler: /bin/cc - skipped
+[0.436s] -- Detecting C compile features
+[0.437s] -- Detecting C compile features - done
+[0.451s] -- Detecting CXX compiler ABI info
+[0.597s] -- Detecting CXX compiler ABI info - done
+[0.614s] -- Check for working CXX compiler: /bin/c++ - skipped
+[0.614s] -- Detecting CXX compile features
+[0.614s] -- Detecting CXX compile features - done
+[0.621s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.846s] -- Found Python3: /bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.966s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.038s] -- Found rclpy: 7.1.11 (/opt/ros/jazzy/share/rclpy/cmake)
+[1.042s] -- Found hippo_control_msgs: 0.0.1 (/opt/ros/jazzy/share/hippo_control_msgs/cmake)
+[1.105s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.127s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.151s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.177s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.397s] -- Configuring done (1.4s)
+[1.401s] -- Generating done (0.0s)
+[1.404s] -- Build files have been written to: /home/kovilevip/fav/ros2/build/keyboard_control
+[1.416s] Invoked command in '/home/kovilevip/fav/ros2/build/keyboard_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /bin/cmake /home/kovilevip/fav/ros2/src/fav/keyboard_control --no-warn-unused-cli -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kovilevip/fav/ros2/install/keyboard_control
+[1.417s] Invoking command in '/home/kovilevip/fav/ros2/build/keyboard_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /bin/cmake --build /home/kovilevip/fav/ros2/build/keyboard_control -- -j12 -l12
+[1.481s] Invoked command in '/home/kovilevip/fav/ros2/build/keyboard_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /bin/cmake --build /home/kovilevip/fav/ros2/build/keyboard_control -- -j12 -l12
+[1.497s] Invoking command in '/home/kovilevip/fav/ros2/build/keyboard_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /bin/cmake --install /home/kovilevip/fav/ros2/build/keyboard_control
+[1.512s] -- Install configuration: ""
+[1.513s] -- Execute custom install script
+[1.513s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/lib/keyboard_control/keyboard_control_node
+[1.526s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/share/ament_index/resource_index/package_run_dependencies/keyboard_control
+[1.541s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/share/ament_index/resource_index/parent_prefix_path/keyboard_control
+[1.554s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/environment/ament_prefix_path.sh
+[1.569s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/environment/ament_prefix_path.dsv
+[1.582s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/environment/path.sh
+[1.595s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/environment/path.dsv
+[1.609s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/local_setup.bash
+[1.622s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/local_setup.sh
+[1.638s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/local_setup.zsh
+[1.652s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/local_setup.dsv
+[1.665s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/package.dsv
+[1.679s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/share/ament_index/resource_index/packages/keyboard_control
+[1.694s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/cmake/keyboard_controlConfig.cmake
+[1.708s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/cmake/keyboard_controlConfig-version.cmake
+[1.721s] -- Symlinking: /home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/package.xml
+[1.735s] Invoked command in '/home/kovilevip/fav/ros2/build/keyboard_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /bin/cmake --install /home/kovilevip/fav/ros2/build/keyboard_control

@@ -1,0 +1,4 @@
+source;share/probe_package/local_setup.bash
+source;share/probe_package/local_setup.dsv
+source;share/probe_package/local_setup.sh
+source;share/probe_package/local_setup.zsh

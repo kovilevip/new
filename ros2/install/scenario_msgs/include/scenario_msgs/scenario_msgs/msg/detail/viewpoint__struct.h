@@ -1,0 +1,1 @@
+/home/kovilevip/fav/ros2/build/scenario_msgs/rosidl_generator_c/scenario_msgs/msg/detail/viewpoint__struct.h

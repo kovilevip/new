@@ -1,0 +1,1 @@
+/home/kovilevip/fav/ros2/src/depth_control/launch/depth_control_full.launch.py

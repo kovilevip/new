@@ -1,0 +1,1 @@
+/home/kovilevip/fav/ros2/src/fav/scenario_msgs/msg/Viewpoints.msg

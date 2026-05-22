@@ -1,0 +1,29 @@
+{
+     "[python]": {
+         "editor.formatOnSaveMode": "file",
+         "editor.formatOnSave": true,
+         "editor.defaultFormatter": "eeyore.yapf",
+     },
+     "yapf.args": ["--style", "{based_on_style: pep8, indent_width: 4, column_limit: 80}"],
+     "python.analysis.completeFunctionParens": true,
+     "clang-format.language.cpp.enable": true,
+     "autoDocstring.docstringFormat": "google",
+     "files.insertFinalNewline": false,
+     "yaml.format.enable": true,
+     "yaml.validate": true,
+     // use google style per default
+     "C_Cpp.clang_format_fallbackStyle": "Google",
+     // never fall back to tag parser
+     "C_Cpp.intelliSenseEngineFallback": "disabled",
+     "C_Cpp.codeAnalysis.clangTidy.enabled": true,
+     // use compile_commands.json specified in c_cpp_properties.json
+    "C_Cpp.codeAnalysis.clangTidy.useBuildPath": true,
+    "python.autoComplete.extraPaths": [
+        "/home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ]
+ }

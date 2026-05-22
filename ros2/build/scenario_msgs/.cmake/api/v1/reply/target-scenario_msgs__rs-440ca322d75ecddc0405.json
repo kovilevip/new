@@ -1,0 +1,73 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target"
+		],
+		"files" : 
+		[
+			"/home/kovilevip/fav/ros2/build/scenario_msgs/scenario_msgs__rs/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 35,
+				"parent" : 0
+			}
+		]
+	},
+	"id" : "scenario_msgs__rs::@accfc42c8a6d57ac243b",
+	"name" : "scenario_msgs__rs",
+	"paths" : 
+	{
+		"build" : "scenario_msgs__rs",
+		"source" : "/home/kovilevip/fav/ros2/build/scenario_msgs/scenario_msgs__rs"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "/home/kovilevip/fav/ros2/build/scenario_msgs/scenario_msgs__rs/CMakeFiles/scenario_msgs__rs",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/kovilevip/fav/ros2/build/scenario_msgs/scenario_msgs__rs/CMakeFiles/scenario_msgs__rs.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/kovilevip/fav/ros2/build/scenario_msgs/rosidl_generator_rs/scenario_msgs/rust/src/lib.rs.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

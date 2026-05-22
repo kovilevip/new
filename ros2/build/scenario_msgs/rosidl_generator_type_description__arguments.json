@@ -1,0 +1,18 @@
+{
+  "package_name": "scenario_msgs",
+  "output_dir": "/home/kovilevip/fav/ros2/build/scenario_msgs/rosidl_generator_type_description/scenario_msgs",
+  "idl_tuples": [
+    "/home/kovilevip/fav/ros2/build/scenario_msgs/rosidl_adapter/scenario_msgs:msg/PolygonsStamped.idl",
+    "/home/kovilevip/fav/ros2/build/scenario_msgs/rosidl_adapter/scenario_msgs:msg/Viewpoint.idl",
+    "/home/kovilevip/fav/ros2/build/scenario_msgs/rosidl_adapter/scenario_msgs:msg/Viewpoints.idl",
+    "/home/kovilevip/fav/ros2/build/scenario_msgs/rosidl_adapter/scenario_msgs:srv/MoveToStart.idl",
+    "/home/kovilevip/fav/ros2/build/scenario_msgs/rosidl_adapter/scenario_msgs:srv/SetPath.idl"
+  ],
+  "include_paths": [
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs",
+    "nav_msgs:/opt/ros/jazzy/share/nav_msgs",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+    "recommendations": [
+         // generate docstring snippets for python
+      "njpwerner.autodocstring",
+         // python language support
+      "ms-python.python",
+      "eeyore.yapf",
+         // cpp language support
+      "ms-vscode.cpptools",
+         // yaml language support
+      "redhat.vscode-yaml",
+         // ROS extension
+      "ms-iot.vscode-ros",
+         // xml language support
+      "redhat.vscode-xml",
+         // syntax support for cmake files
+      "twxs.cmake",
+         // generate doxygen comments
+      "cschlosser.doxdocgen"
+    ]
+}

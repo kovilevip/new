@@ -1,0 +1,332 @@
+[0.012s] Invoking command in '/home/kovilevip/fav/ros2/build/scenario_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /bin/cmake /home/kovilevip/fav/ros2/src/fav/scenario_msgs --no-warn-unused-cli -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kovilevip/fav/ros2/install/scenario_msgs
+[0.028s] Not searching for unused variables given on the command line.
+[0.183s] -- The C compiler identification is GNU 13.3.0
+[0.264s] -- The CXX compiler identification is GNU 13.3.0
+[0.287s] -- Detecting C compiler ABI info
+[0.429s] -- Detecting C compiler ABI info - done
+[0.443s] -- Check for working C compiler: /bin/cc - skipped
+[0.444s] -- Detecting C compile features
+[0.444s] -- Detecting C compile features - done
+[0.459s] -- Detecting CXX compiler ABI info
+[0.604s] -- Detecting CXX compiler ABI info - done
+[0.620s] -- Check for working CXX compiler: /bin/c++ - skipped
+[0.620s] -- Detecting CXX compile features
+[0.621s] -- Detecting CXX compile features - done
+[0.627s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.854s] -- Found Python3: /bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.972s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.045s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.055s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.137s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.209s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.215s] -- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.263s] -- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.286s] -- Found nav_msgs: 5.3.7 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[2.235s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[2.859s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.675s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.679s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[3.836s] -- Found PythonExtra: /bin/python3  
+[4.404s] -- Found Python3: /bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[4.546s] -- Found Python3: /bin/python3 (found version "3.12.3") found components: Interpreter 
+[4.558s] -- Configuring done (4.5s)
+[4.613s] -- Generating done (0.0s)
+[4.629s] -- Build files have been written to: /home/kovilevip/fav/ros2/build/scenario_msgs
+[4.644s] Invoked command in '/home/kovilevip/fav/ros2/build/scenario_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /bin/cmake /home/kovilevip/fav/ros2/src/fav/scenario_msgs --no-warn-unused-cli -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kovilevip/fav/ros2/install/scenario_msgs
+[4.644s] Invoking command in '/home/kovilevip/fav/ros2/build/scenario_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /bin/cmake --build /home/kovilevip/fav/ros2/build/scenario_msgs -- -j12 -l12
+[4.721s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[4.722s] [  2%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[4.736s] [  2%] Built target ament_cmake_python_symlink_scenario_msgs
+[5.050s] running egg_info
+[5.052s] creating scenario_msgs.egg-info
+[5.077s] [  2%] Built target scenario_msgs__rosidl_generator_type_description
+[5.083s] writing scenario_msgs.egg-info/PKG-INFO
+[5.083s] writing dependency_links to scenario_msgs.egg-info/dependency_links.txt
+[5.084s] writing top-level names to scenario_msgs.egg-info/top_level.txt
+[5.084s] writing manifest file 'scenario_msgs.egg-info/SOURCES.txt'
+[5.098s] [  4%] [34m[1mGenerating C code for ROS interfaces[0m
+[5.122s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[5.127s] [  5%] Built target scenario_msgs__rs
+[5.177s] reading manifest file 'scenario_msgs.egg-info/SOURCES.txt'
+[5.178s] writing manifest file 'scenario_msgs.egg-info/SOURCES.txt'
+[5.220s] [  5%] Built target ament_cmake_python_build_scenario_msgs_egg
+[5.716s] [  5%] Built target scenario_msgs__cpp
+[5.863s] [  8%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_c.dir/rosidl_generator_c/scenario_msgs/msg/detail/polygons_stamped__type_support.c.o[0m
+[5.863s] [  8%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_c.dir/rosidl_generator_c/scenario_msgs/msg/detail/polygons_stamped__functions.c.o[0m
+[5.863s] [ 10%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_c.dir/rosidl_generator_c/scenario_msgs/msg/detail/viewpoint__description.c.o[0m
+[5.863s] [ 10%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_c.dir/rosidl_generator_c/scenario_msgs/msg/detail/polygons_stamped__description.c.o[0m
+[5.864s] [ 13%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_c.dir/rosidl_generator_c/scenario_msgs/msg/detail/viewpoint__type_support.c.o[0m
+[5.864s] [ 13%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_c.dir/rosidl_generator_c/scenario_msgs/msg/detail/viewpoint__functions.c.o[0m
+[5.864s] [ 14%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_c.dir/rosidl_generator_c/scenario_msgs/msg/detail/viewpoints__description.c.o[0m
+[5.865s] [ 16%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_c.dir/rosidl_generator_c/scenario_msgs/msg/detail/viewpoints__functions.c.o[0m
+[5.865s] [ 17%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_c.dir/rosidl_generator_c/scenario_msgs/msg/detail/viewpoints__type_support.c.o[0m
+[5.866s] [ 18%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_c.dir/rosidl_generator_c/scenario_msgs/srv/detail/move_to_start__description.c.o[0m
+[5.866s] [ 20%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_c.dir/rosidl_generator_c/scenario_msgs/srv/detail/move_to_start__functions.c.o[0m
+[5.867s] [ 21%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_c.dir/rosidl_generator_c/scenario_msgs/srv/detail/move_to_start__type_support.c.o[0m
+[5.958s] [ 22%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_c.dir/rosidl_generator_c/scenario_msgs/srv/detail/set_path__description.c.o[0m
+[5.959s] [ 24%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_c.dir/rosidl_generator_c/scenario_msgs/srv/detail/set_path__functions.c.o[0m
+[5.960s] [ 25%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_c.dir/rosidl_generator_c/scenario_msgs/srv/detail/set_path__type_support.c.o[0m
+[6.088s] [ 26%] [32m[1mLinking C shared library libscenario_msgs__rosidl_generator_c.so[0m
+[6.142s] [ 26%] Built target scenario_msgs__rosidl_generator_c
+[6.158s] [ 28%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[6.158s] [ 30%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[6.159s] [ 30%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[6.161s] [ 32%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[6.163s] [ 34%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[6.163s] [ 34%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[6.745s] [ 38%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/scenario_msgs/msg/polygons_stamped__type_support.cpp.o[0m
+[6.745s] [ 38%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/scenario_msgs/srv/move_to_start__type_support.cpp.o[0m
+[6.745s] [ 38%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/scenario_msgs/msg/viewpoint__type_support.cpp.o[0m
+[6.746s] [ 40%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/scenario_msgs/msg/viewpoints__type_support.cpp.o[0m
+[6.746s] [ 41%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/scenario_msgs/srv/set_path__type_support.cpp.o[0m
+[6.879s] [ 42%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/scenario_msgs/msg/polygons_stamped__type_support.cpp.o[0m
+[6.901s] [ 44%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/scenario_msgs/msg/viewpoint__type_support.cpp.o[0m
+[6.902s] [ 45%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/scenario_msgs/msg/viewpoints__type_support.cpp.o[0m
+[6.967s] [ 46%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/scenario_msgs/msg/detail/polygons_stamped__type_support.cpp.o[0m
+[7.015s] [ 48%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/scenario_msgs/srv/move_to_start__type_support.cpp.o[0m
+[7.022s] [ 50%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/scenario_msgs/srv/set_path__type_support.cpp.o[0m
+[7.022s] [ 50%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/scenario_msgs/msg/detail/viewpoint__type_support.cpp.o[0m
+[7.073s] [ 52%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/scenario_msgs/msg/detail/polygons_stamped__type_support.c.o[0m
+[7.165s] [ 53%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/scenario_msgs/msg/detail/viewpoint__type_support.c.o[0m
+[7.166s] [ 54%] [32m[1mLinking CXX shared library libscenario_msgs__rosidl_typesupport_c.so[0m
+[7.200s] [ 56%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/scenario_msgs/msg/detail/viewpoints__type_support.cpp.o[0m
+[7.301s] [ 57%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/scenario_msgs/msg/detail/viewpoints__type_support.c.o[0m
+[7.305s] [ 57%] Built target scenario_msgs__rosidl_typesupport_c
+[7.345s] [ 58%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/scenario_msgs/srv/detail/move_to_start__type_support.cpp.o[0m
+[7.445s] [ 60%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/scenario_msgs/srv/detail/move_to_start__type_support.c.o[0m
+[7.596s] [ 61%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/scenario_msgs/msg/detail/dds_fastrtps/polygons_stamped__type_support.cpp.o[0m
+[7.634s] [ 62%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/scenario_msgs/srv/detail/set_path__type_support.c.o[0m
+[7.807s] [ 64%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/scenario_msgs/srv/detail/set_path__type_support.cpp.o[0m
+[7.811s] [ 65%] [32m[1mLinking C shared library libscenario_msgs__rosidl_typesupport_introspection_c.so[0m
+[7.845s] [ 66%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/scenario_msgs/msg/detail/polygons_stamped__type_support_c.cpp.o[0m
+[7.869s] [ 68%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/scenario_msgs/msg/detail/viewpoint__type_support_c.cpp.o[0m
+[7.925s] [ 68%] Built target scenario_msgs__rosidl_typesupport_introspection_c
+[7.946s] [ 69%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/scenario_msgs/msg/detail/dds_fastrtps/viewpoint__type_support.cpp.o[0m
+[7.957s] [ 70%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/scenario_msgs/msg/detail/dds_fastrtps/viewpoints__type_support.cpp.o[0m
+[8.202s] [ 72%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/scenario_msgs/msg/detail/viewpoints__type_support_c.cpp.o[0m
+[8.355s] [ 73%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/scenario_msgs/srv/detail/dds_fastrtps/move_to_start__type_support.cpp.o[0m
+[8.428s] [ 74%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/scenario_msgs/srv/detail/move_to_start__type_support_c.cpp.o[0m
+[8.461s] [ 76%] [32m[1mLinking CXX shared library libscenario_msgs__rosidl_typesupport_cpp.so[0m
+[8.682s] [ 77%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/scenario_msgs/srv/detail/dds_fastrtps/set_path__type_support.cpp.o[0m
+[8.727s] [ 77%] Built target scenario_msgs__rosidl_typesupport_cpp
+[8.757s] [ 78%] [32mBuilding CXX object CMakeFiles/scenario_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/scenario_msgs/srv/detail/set_path__type_support_c.cpp.o[0m
+[10.056s] [ 80%] [32m[1mLinking CXX shared library libscenario_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[10.227s] [ 80%] Built target scenario_msgs__rosidl_typesupport_introspection_cpp
+[10.621s] [ 81%] [32m[1mLinking CXX shared library libscenario_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[10.770s] [ 81%] Built target scenario_msgs__rosidl_typesupport_fastrtps_c
+[10.891s] [ 82%] [32m[1mLinking CXX shared library libscenario_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[10.999s] [ 82%] Built target scenario_msgs__rosidl_typesupport_fastrtps_cpp
+[11.037s] [ 82%] Built target scenario_msgs
+[11.075s] [ 84%] [34m[1mGenerating Python code for ROS interfaces[0m
+[11.987s] [ 84%] Built target scenario_msgs__py
+[12.021s] [ 85%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_py.dir/rosidl_generator_py/scenario_msgs/msg/_polygons_stamped_s.c.o[0m
+[12.022s] [ 86%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_py.dir/rosidl_generator_py/scenario_msgs/msg/_viewpoint_s.c.o[0m
+[12.025s] [ 88%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_py.dir/rosidl_generator_py/scenario_msgs/srv/_set_path_s.c.o[0m
+[12.026s] [ 89%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_py.dir/rosidl_generator_py/scenario_msgs/msg/_viewpoints_s.c.o[0m
+[12.027s] [ 90%] [32mBuilding C object CMakeFiles/scenario_msgs__rosidl_generator_py.dir/rosidl_generator_py/scenario_msgs/srv/_move_to_start_s.c.o[0m
+[12.335s] [ 92%] [32m[1mLinking C shared library libscenario_msgs__rosidl_generator_py.so[0m
+[12.410s] [ 92%] Built target scenario_msgs__rosidl_generator_py
+[12.443s] [ 93%] [32mBuilding C object CMakeFiles/scenario_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/scenario_msgs/_scenario_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[12.443s] [ 94%] [32mBuilding C object CMakeFiles/scenario_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/scenario_msgs/_scenario_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[12.445s] [ 96%] [32mBuilding C object CMakeFiles/scenario_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/scenario_msgs/_scenario_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[12.659s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/scenario_msgs/scenario_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[12.662s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/scenario_msgs/scenario_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[12.667s] [100%] [32m[1mLinking C shared module rosidl_generator_py/scenario_msgs/scenario_msgs_s__rosidl_typesupport_c.so[0m
+[12.711s] [100%] Built target scenario_msgs_s__rosidl_typesupport_introspection_c
+[12.716s] [100%] Built target scenario_msgs_s__rosidl_typesupport_c
+[12.717s] [100%] Built target scenario_msgs_s__rosidl_typesupport_fastrtps_c
+[12.733s] Invoked command in '/home/kovilevip/fav/ros2/build/scenario_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /bin/cmake --build /home/kovilevip/fav/ros2/build/scenario_msgs -- -j12 -l12
+[12.734s] Invoking command in '/home/kovilevip/fav/ros2/build/scenario_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /bin/cmake --install /home/kovilevip/fav/ros2/build/scenario_msgs
+[12.746s] -- Install configuration: ""
+[12.747s] -- Execute custom install script
+[12.747s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/ament_index/resource_index/rosidl_interfaces/scenario_msgs
+[12.758s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/msg/PolygonsStamped.json
+[12.769s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/msg/Viewpoint.json
+[12.780s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/msg/Viewpoints.json
+[12.791s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/srv/MoveToStart.json
+[12.800s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/srv/SetPath.json
+[12.810s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/polygons_stamped__functions.h
+[12.820s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/polygons_stamped__struct.h
+[12.831s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/polygons_stamped__type_support.h
+[12.842s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoint__functions.h
+[12.852s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoint__struct.h
+[12.865s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoint__type_support.h
+[12.874s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoints__functions.h
+[12.883s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoints__struct.h
+[12.893s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoints__type_support.h
+[12.904s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/polygons_stamped.h
+[12.914s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/rosidl_generator_c__visibility_control.h
+[12.926s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/viewpoint.h
+[12.935s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/viewpoints.h
+[12.945s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/move_to_start__functions.h
+[12.955s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/move_to_start__struct.h
+[12.966s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/move_to_start__type_support.h
+[12.975s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/set_path__functions.h
+[12.985s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/set_path__struct.h
+[12.996s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/set_path__type_support.h
+[13.005s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/move_to_start.h
+[13.016s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/set_path.h
+[13.026s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/environment/library_path.sh
+[13.036s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/environment/library_path.dsv
+[13.047s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/polygons_stamped__rosidl_typesupport_fastrtps_c.h
+[13.056s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoint__rosidl_typesupport_fastrtps_c.h
+[13.065s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoints__rosidl_typesupport_fastrtps_c.h
+[13.077s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[13.087s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/move_to_start__rosidl_typesupport_fastrtps_c.h
+[13.099s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/set_path__rosidl_typesupport_fastrtps_c.h
+[13.109s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/polygons_stamped__rosidl_typesupport_introspection_c.h
+[13.119s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoint__rosidl_typesupport_introspection_c.h
+[13.129s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoints__rosidl_typesupport_introspection_c.h
+[13.138s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[13.147s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/move_to_start__rosidl_typesupport_introspection_c.h
+[13.158s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/set_path__rosidl_typesupport_introspection_c.h
+[13.169s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/polygons_stamped__builder.hpp
+[13.178s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/polygons_stamped__struct.hpp
+[13.188s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/polygons_stamped__traits.hpp
+[13.197s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/polygons_stamped__type_support.hpp
+[13.207s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoint__builder.hpp
+[13.218s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoint__struct.hpp
+[13.227s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoint__traits.hpp
+[13.237s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoint__type_support.hpp
+[13.247s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoints__builder.hpp
+[13.257s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoints__struct.hpp
+[13.266s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoints__traits.hpp
+[13.275s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoints__type_support.hpp
+[13.285s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/polygons_stamped.hpp
+[13.295s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[13.305s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/viewpoint.hpp
+[13.315s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/viewpoints.hpp
+[13.324s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/move_to_start__builder.hpp
+[13.334s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/move_to_start__struct.hpp
+[13.343s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/move_to_start__traits.hpp
+[13.352s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/move_to_start__type_support.hpp
+[13.364s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/set_path__builder.hpp
+[13.377s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/set_path__struct.hpp
+[13.390s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/set_path__traits.hpp
+[13.402s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/set_path__type_support.hpp
+[13.414s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/move_to_start.hpp
+[13.425s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/set_path.hpp
+[13.441s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/polygons_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[13.454s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoint__rosidl_typesupport_fastrtps_cpp.hpp
+[13.468s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoints__rosidl_typesupport_fastrtps_cpp.hpp
+[13.481s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[13.491s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/move_to_start__rosidl_typesupport_fastrtps_cpp.hpp
+[13.504s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/set_path__rosidl_typesupport_fastrtps_cpp.hpp
+[13.516s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/polygons_stamped__rosidl_typesupport_introspection_cpp.hpp
+[13.529s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoint__rosidl_typesupport_introspection_cpp.hpp
+[13.541s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/msg/detail/viewpoints__rosidl_typesupport_introspection_cpp.hpp
+[13.553s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/move_to_start__rosidl_typesupport_introspection_cpp.hpp
+[13.564s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/include/scenario_msgs/scenario_msgs/srv/detail/set_path__rosidl_typesupport_introspection_cpp.hpp
+[13.575s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/environment/pythonpath.sh
+[13.586s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/environment/pythonpath.dsv
+[13.598s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs-0.0.0-py3.12.egg-info/PKG-INFO
+[13.609s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs-0.0.0-py3.12.egg-info/SOURCES.txt
+[13.631s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs-0.0.0-py3.12.egg-info/dependency_links.txt
+[13.651s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs-0.0.0-py3.12.egg-info/top_level.txt
+[13.670s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/__init__.py
+[13.685s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/_scenario_msgs_s.ep.rosidl_typesupport_c.c
+[13.698s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/_scenario_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[13.710s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/_scenario_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[13.721s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/msg/__init__.py
+[13.732s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/msg/_polygons_stamped.py
+[13.743s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/msg/_polygons_stamped_s.c
+[13.753s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/msg/_viewpoint.py
+[13.765s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/msg/_viewpoint_s.c
+[13.775s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/msg/_viewpoints.py
+[13.786s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/msg/_viewpoints_s.c
+[13.797s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/scenario_msgs_s__rosidl_typesupport_c.so
+[13.811s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/scenario_msgs_s__rosidl_typesupport_fastrtps_c.so
+[13.821s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/scenario_msgs_s__rosidl_typesupport_introspection_c.so
+[13.834s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/srv/__init__.py
+[13.846s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/srv/_move_to_start.py
+[13.859s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/srv/_move_to_start_s.c
+[13.871s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/srv/_set_path.py
+[13.884s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/srv/_set_path_s.c
+[13.896s] -- Up-to-date symlink: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/scenario_msgs_s__rosidl_typesupport_fastrtps_c.so
+[13.896s] -- Up-to-date symlink: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/scenario_msgs_s__rosidl_typesupport_introspection_c.so
+[13.897s] -- Up-to-date symlink: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/scenario_msgs_s__rosidl_typesupport_c.so
+[13.897s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/ament_index/resource_index/rust_packages/scenario_msgs
+[13.910s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/rust/Cargo.toml
+[13.922s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/rust/build.rs
+[13.934s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/rust/src/lib.rs
+[13.946s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/rust/src/msg.rs
+[13.958s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/rust/src/msg/rmw.rs
+[13.970s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/rust/src/srv.rs
+[13.982s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/rust/src/srv/rmw.rs
+[13.993s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/msg/PolygonsStamped.idl
+[14.005s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/msg/Viewpoint.idl
+[14.017s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/msg/Viewpoints.idl
+[14.028s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/srv/MoveToStart.idl
+[14.038s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/srv/SetPath.idl
+[14.050s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/msg/PolygonsStamped.msg
+[14.063s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/msg/Viewpoint.msg
+[14.077s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/msg/Viewpoints.msg
+[14.090s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/srv/MoveToStart.srv
+[14.107s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/srv/SetPath.srv
+[14.125s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/ament_index/resource_index/package_run_dependencies/scenario_msgs
+[14.143s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/ament_index/resource_index/parent_prefix_path/scenario_msgs
+[14.161s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/environment/ament_prefix_path.sh
+[14.174s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/environment/ament_prefix_path.dsv
+[14.185s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/environment/path.sh
+[14.197s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/environment/path.dsv
+[14.207s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/local_setup.bash
+[14.218s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/local_setup.sh
+[14.229s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/local_setup.zsh
+[14.241s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/local_setup.dsv
+[14.252s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/package.dsv
+[14.266s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/ament_index/resource_index/packages/scenario_msgs
+[14.278s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/rosidl_cmake-extras.cmake
+[14.291s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[14.304s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[14.316s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[14.328s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[14.339s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[14.349s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[14.358s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/scenario_msgsConfig.cmake
+[14.369s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/scenario_msgsConfig-version.cmake
+[14.378s] -- Symlinking: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/package.xml
+[14.387s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_generator_c.so
+[14.388s] -- Set non-toolchain portion of runtime path of "/home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_generator_c.so" to ""
+[14.388s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_typesupport_fastrtps_c.so
+[14.388s] -- Set non-toolchain portion of runtime path of "/home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[14.388s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_typesupport_introspection_c.so
+[14.388s] -- Set non-toolchain portion of runtime path of "/home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_typesupport_introspection_c.so" to ""
+[14.388s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_typesupport_c.so
+[14.388s] -- Set non-toolchain portion of runtime path of "/home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_typesupport_c.so" to ""
+[14.388s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_typesupport_fastrtps_cpp.so
+[14.389s] -- Set non-toolchain portion of runtime path of "/home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[14.389s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_typesupport_introspection_cpp.so
+[14.389s] -- Set non-toolchain portion of runtime path of "/home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[14.389s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_typesupport_cpp.so
+[14.389s] -- Set non-toolchain portion of runtime path of "/home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_typesupport_cpp.so" to ""
+[14.446s] Listing '/home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs'...
+[14.446s] Compiling '/home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/__init__.py'...
+[14.446s] Listing '/home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/msg'...
+[14.446s] Compiling '/home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/msg/__init__.py'...
+[14.446s] Compiling '/home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/msg/_polygons_stamped.py'...
+[14.446s] Compiling '/home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/msg/_viewpoint.py'...
+[14.446s] Compiling '/home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/msg/_viewpoints.py'...
+[14.446s] Listing '/home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/srv'...
+[14.446s] Compiling '/home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/srv/__init__.py'...
+[14.446s] Compiling '/home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/srv/_move_to_start.py'...
+[14.446s] Compiling '/home/kovilevip/fav/ros2/install/scenario_msgs/lib/python3.12/site-packages/scenario_msgs/srv/_set_path.py'...
+[14.452s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_generator_py.so
+[14.452s] -- Set non-toolchain portion of runtime path of "/home/kovilevip/fav/ros2/install/scenario_msgs/lib/libscenario_msgs__rosidl_generator_py.so" to ""
+[14.452s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/export_scenario_msgs__rosidl_generator_cExport.cmake
+[14.452s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/export_scenario_msgs__rosidl_generator_cExport-noconfig.cmake
+[14.452s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/export_scenario_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[14.453s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/export_scenario_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[14.453s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/scenario_msgs__rosidl_typesupport_introspection_cExport.cmake
+[14.453s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/scenario_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[14.453s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/scenario_msgs__rosidl_typesupport_cExport.cmake
+[14.453s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/scenario_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[14.453s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/export_scenario_msgs__rosidl_generator_cppExport.cmake
+[14.453s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/export_scenario_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[14.453s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/export_scenario_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[14.453s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/scenario_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[14.453s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/scenario_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[14.453s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/scenario_msgs__rosidl_typesupport_cppExport.cmake
+[14.453s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/scenario_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[14.453s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/export_scenario_msgs__rosidl_generator_pyExport.cmake
+[14.453s] -- Installing: /home/kovilevip/fav/ros2/install/scenario_msgs/share/scenario_msgs/cmake/export_scenario_msgs__rosidl_generator_pyExport-noconfig.cmake
+[14.456s] Invoked command in '/home/kovilevip/fav/ros2/build/scenario_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /bin/cmake --install /home/kovilevip/fav/ros2/build/scenario_msgs

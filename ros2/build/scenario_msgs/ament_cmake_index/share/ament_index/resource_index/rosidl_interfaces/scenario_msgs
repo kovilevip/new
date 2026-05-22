@@ -1,0 +1,10 @@
+msg/PolygonsStamped.idl
+msg/PolygonsStamped.msg
+msg/Viewpoint.idl
+msg/Viewpoint.msg
+msg/Viewpoints.idl
+msg/Viewpoints.msg
+srv/MoveToStart.idl
+srv/MoveToStart.srv
+srv/SetPath.idl
+srv/SetPath.srv

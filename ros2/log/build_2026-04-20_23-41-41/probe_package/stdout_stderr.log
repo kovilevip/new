@@ -1,0 +1,37 @@
+Not searching for unused variables given on the command line.
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclpy: 7.1.11 (/opt/ros/jazzy/share/rclpy/cmake)
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/kovilevip/fav/ros2/build/probe_package
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/kovilevip/fav/ros2/install/probe_package/share/ament_index/resource_index/package_run_dependencies/probe_package
+-- Symlinking: /home/kovilevip/fav/ros2/install/probe_package/share/ament_index/resource_index/parent_prefix_path/probe_package
+-- Symlinking: /home/kovilevip/fav/ros2/install/probe_package/share/probe_package/environment/ament_prefix_path.sh
+-- Symlinking: /home/kovilevip/fav/ros2/install/probe_package/share/probe_package/environment/ament_prefix_path.dsv
+-- Symlinking: /home/kovilevip/fav/ros2/install/probe_package/share/probe_package/environment/path.sh
+-- Symlinking: /home/kovilevip/fav/ros2/install/probe_package/share/probe_package/environment/path.dsv
+-- Symlinking: /home/kovilevip/fav/ros2/install/probe_package/share/probe_package/local_setup.bash
+-- Symlinking: /home/kovilevip/fav/ros2/install/probe_package/share/probe_package/local_setup.sh
+-- Symlinking: /home/kovilevip/fav/ros2/install/probe_package/share/probe_package/local_setup.zsh
+-- Symlinking: /home/kovilevip/fav/ros2/install/probe_package/share/probe_package/local_setup.dsv
+-- Symlinking: /home/kovilevip/fav/ros2/install/probe_package/share/probe_package/package.dsv
+-- Symlinking: /home/kovilevip/fav/ros2/install/probe_package/share/ament_index/resource_index/packages/probe_package
+-- Symlinking: /home/kovilevip/fav/ros2/install/probe_package/share/probe_package/cmake/probe_packageConfig.cmake
+-- Symlinking: /home/kovilevip/fav/ros2/install/probe_package/share/probe_package/cmake/probe_packageConfig-version.cmake
+-- Symlinking: /home/kovilevip/fav/ros2/install/probe_package/share/probe_package/package.xml

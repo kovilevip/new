@@ -1,0 +1,1 @@
+/home/kovilevip/fav/ros2/build/scenario_msgs/rosidl_generator_rs/scenario_msgs/rust/src/lib.rs

@@ -1,0 +1,16 @@
+/home/kovilevip/fav/ros2/install/keyboard_control/lib/keyboard_control/keyboard_control_node
+/home/kovilevip/fav/ros2/install/keyboard_control/share/ament_index/resource_index/package_run_dependencies/keyboard_control
+/home/kovilevip/fav/ros2/install/keyboard_control/share/ament_index/resource_index/parent_prefix_path/keyboard_control
+/home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/environment/ament_prefix_path.sh
+/home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/environment/ament_prefix_path.dsv
+/home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/environment/path.sh
+/home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/environment/path.dsv
+/home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/local_setup.bash
+/home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/local_setup.sh
+/home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/local_setup.zsh
+/home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/local_setup.dsv
+/home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/package.dsv
+/home/kovilevip/fav/ros2/install/keyboard_control/share/ament_index/resource_index/packages/keyboard_control
+/home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/cmake/keyboard_controlConfig.cmake
+/home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/cmake/keyboard_controlConfig-version.cmake
+/home/kovilevip/fav/ros2/install/keyboard_control/share/keyboard_control/package.xml
